@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes fadein { from { opacity: 0; transform: translateY(4px); } }
+.fade { animation: fadein .3s ease; }
+body { @apply bg-slate-50 text-slate-800 antialiased; font-family: Inter, system-ui, 'Segoe UI', sans-serif; }
+.card { @apply rounded-2xl border border-slate-200 bg-white p-4 shadow-sm; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-teal-800 px-4 py-2 text-sm font-medium text-white hover:bg-teal-700 disabled:opacity-50; }
+.btn2 { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50; }
+.inp { @apply w-full rounded-xl border border-slate-300 px-3 py-2 text-sm outline-none focus:border-teal-700 focus:ring-2 focus:ring-teal-100; }
+.lbl { @apply mb-1 block text-xs font-medium text-slate-600; }
+th { @apply px-3 py-2 text-left text-xs font-semibold uppercase text-slate-500; }
+td { @apply px-3 py-2 text-sm; }
